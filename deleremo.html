@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>steps of deleting a remote repository by using git bash </h1>
+
+    <h3>sep 1:if you are new, first install GitHub CLI</h3>
+
+    <ol>open powershell and type "winget install --id GitHub.cli"</ol>
+    <ol>type "Y" if you asked to accept the installation terms</ol>
+    <ol>type "gh --version" to chech wether GitHub cli is installed</ol>
+    <h3>step2: Authenticating GitHub CLI using a token</h3>
+
+    <ol>open github
+    <ol> press your profile pic</ol>
+    <ol> select "Settings"</ol>
+    <ol>In the left sidebar, click "Developer settings"</ol>
+    <ol>Click "Personal access tokens" and then "Tokens (fine-grained tokens)"</ol>
+    <ol>enter a name for your token, select</ol>
+    <ol>set administaration to read and write</ol>
+    <ol>Click "Generate new token" and select the scopes you need</ol>
+
+    <h3>step 4: log in</h3>
+
+    <ol>open powershell and type "gh auth login"</ol>
+    <ol>select "GitHub.com"</ol>
+    <ol>select "HTTPS"</ol>
+    <ol>select "Paste an authentication token"</ol>
+    <ol>pate your token and press enter</ol>
+    <ol>you can see the message saying "you were already logged in to this account"</ol>
+    <ol>in powershell run "gh auth status" to verify authentication</ol>
+
+    <h3> step 5: delete repo</h3>
+
+    <ol>in git bash run "gh repo delete Username/repository name"</ol>
+
+    <h4>Warning:</h4>
+    <p>If githu token does not have permission to delete remote repo, in gitbash run "gh auth refresh -h github.com -s delete_repo"</p>
+    <h4> then the last step is:"gh repo delete username/repo name"</h4>
+    <body>
+</html>
